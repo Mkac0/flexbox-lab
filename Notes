@@ -1,0 +1,27 @@
+A quick note before you dive in
+If you get stuck during the lab, we recommend revisiting the lesson materials first. They’re designed to provide you with the information and examples that will help you complete the exercises.
+
+Key points from the lesson:
+1. Flexbox properties set on parents primarily affect their immediate children.
+2. You can nest flexboxes within one another to create more complex layouts.
+3. Always consider the default behavior of elements compared to their behavior when placed inside a flexbox, and understand how to control that behavior.
+4. When in doubt, consult the Complete Guide to Flexbox for detailed guidance and examples to assist you in this process.
+
+There are four distinct sections of this webpage:
+- The top nav
+- The hero content
+- The sub-nav
+- The main content
+
+This breakdown can be subjective, but the HTML structure of the page is often a good source of guidance. You’ll notice these four sections correspond directly with the four child elements of <body>:
+- The <nav> element corresponds to the nav bar.
+- The <section id="hero"> element corresponds to the hero content of the page.
+- The <div id="subnav"> element corresponds to the sub-nav.
+- The <main> element corresponds to the main content of the page.
+
+Step 1 : Styling the Nav
+Here are some hints to guide you:
+
+1. Convert the <nav>, <div id="destinations">, and <div id="actions"> elements into flex containers. Keep in mind that this makes <div id="destinations"> and <div id="actions"> both flex children (inside <nav>) and flex parents to their own child elements.
+2. Research a method to create spacing between the elements inside <div id="destinations"> and <div id="actions">.
+3. Vertically centering destinations and actions within the nav bar may pose a challenge. Break down the problem into smaller steps and tackle them one by one.
